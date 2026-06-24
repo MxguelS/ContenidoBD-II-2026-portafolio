@@ -1,0 +1,19 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Entornos / credenciales
+.env
+*.env
+*.local
+config.ini
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
