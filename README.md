@@ -6,11 +6,11 @@ Portafolio digital de la materia **Bases de Datos II**. Contenido organizado por
 
 | Semana | Tema | Enlace |
 |--------|------|--------|
-| 1 | Introducción | _(pendiente)_ |
+| 1 | Introducción | [Ver](Semana-1/README.md) |
 | 2 | Modelado de Base de Datos | [Ver](Semana-2/README.md) |
 | 3 | Tipos de Lenguaje SQL (DDL y DML) | [Ver](Semana-3/README.md) |
 | 4 | Visualizar Datos con Metabase | [Ver](Semana-4/README.md) |
-| 5 | _Se hizo parcial #1_ | __ |
+| 5 | Parcial #1 | [Ver](Semana-5/README.md) |
 | 6 | Herramientas de Visualización de Datos | [Ver](Semana-6/README.md) |
 | 7 | Seguridad en Bases de Datos | [Ver](Semana-7/README.md) |
 | 8 | Programación en Bases de Datos (X-SQL) | [Ver](Semana-8/README.md) |
