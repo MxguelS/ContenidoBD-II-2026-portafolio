@@ -19,7 +19,7 @@ Portafolio digital de la materia **Bases de Datos II**. Contenido organizado por
 | 11 | MongoDB, Python y KPIs | [Ver](Semana-11/README.md) |
 | 12 | Aplicaciones con MongoDB y Mongo Compass | [Ver](Semana-12/README.md) |
 | 13 | Seguridad en Bases de Datos | [Ver](Semana-13/README.md) |
-| 14 | MongoDB avanzado - Seguridad y Admin | [Ver](Semana-14/README.md) |
+| 14 | MongoDB avanzado - Seguridad y Admin | [Ver](Semana-14/README.MD) |
 
 ## Proyectos
 
